@@ -9,6 +9,7 @@ Each folder is one test from our YouTube channel [Strategy Busters](https://www.
 | # | Question | Answer | Verdict | Video |
 |---|---|---|---|---|
 | [001](001-polymarket-winners) | Can you copy the winners on Polymarket? | No: one minute later their profit is gone. 27 of 100 wallets made money. Of 100 first-round winners, 18 won four rounds in a row. About 1 active wallet in 74 looks like real skill. | Copying the winners: **busted**. Real skill: **survived**, but very rare. | [▶ watch](https://www.youtube.com/shorts/GXKRDYiUTg0) |
+| [002](002-100-coins) | Buy 100 coins and wait a year: who picks them best? | It made money in 37 of 84 months, and 95% of the profit came from 2020. In a typical year random coins lost 36%, and popular coins, crypto Twitter and a neural net lost 20% to 25%. Bitcoin alone made 48%. | Any time: **busted**. After a crash: **survived**, but we saw only two crashes. | coming soon |
 
 ## How we test
 
