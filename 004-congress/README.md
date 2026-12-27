@@ -1,8 +1,8 @@
 # 004. Can you copy the stock trades of the US Congress?
 
-<img src="cover.png" width="270" alt="Copy Congress? The app says +32%">
+<a href="https://www.youtube.com/shorts/ox-a5pnDlzg"><img src="cover.png" width="270" alt="Watch the video: can you copy the stock trades of the US Congress?"></a>
 
-**Video:** coming soon. [All tests](../README.md)
+**Video:** [Copy Congress Stock Trades? We Tested 38,000 Purchases](https://www.youtube.com/shorts/ox-a5pnDlzg) (91 seconds). [All tests](../README.md)
 
 ## Answer
 
