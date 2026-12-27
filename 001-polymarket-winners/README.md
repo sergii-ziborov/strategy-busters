@@ -1,12 +1,12 @@
-# 001. Who really wins on Polymarket?
+# 001. Can you copy the winners on Polymarket?
 
-<img src="cover.png" width="270" alt="The verdict: easy money busted, real skill survived">
+<img src="cover.png" width="270" alt="The verdict: copying winners busted, real skill survived">
 
 **Video:** coming soon. [All tests](../README.md)
 
 ## Answer
 
-**Most wallets lose, and a few are really good.** Easy money: **busted**. Real skill: **survived**, but very rare.
+**No. A few wallets are really good, but when you come one minute later, their profit is gone.** Copying the winners: **busted**. Real skill: **survived**, but very rare.
 
 | Question | Result | Where it comes from |
 |---|---|---|
@@ -19,17 +19,33 @@
 | How many would pass by luck? | about 12 | `luck.py` |
 | Did the 37 keep winning? | Four rounds later, 29 of the 33 who still traded were in profit. All other active wallets: 51% | `luck.py` |
 | Did they win every round? | 10 of the 26 who traded in all four rounds (38%). All others: 18% | `luck.py` |
-| Can you copy them one minute later? | No: about 1.5 cents lost per share, 1,301 trades | our notes, code not here yet |
+| What did the 37 earn later? | +$6.2 for every $100 on the 2,253 trades we could copy | `copy_winners.py` |
+| What did a copy earn on the same trades? | -$0.7 for every $100, close to zero. The price was already 2.4 cents higher | `copy_winners.py` |
 
 Numbers from the whole history end on 24 December 2026. If you run the script later, they will be a little different.
 
-## Run it
+## The copy bot
 
-**Luck test, a few seconds:**
+`copy_bot.py` copies any wallet **on paper**. It has no keys and cannot place a bet. No packages needed.
+
+```
+python copy_bot.py check 0xWALLET
+python copy_bot.py watch 0xWALLET
+```
+
+- **check** takes the last purchases of the wallet and shows what you would get one minute later.
+- **watch** waits for new purchases and copies them at the price the sellers really ask.
+
+The address is on the public profile of a trader. The public feed of Polymarket is late by itself, sometimes by minutes. The bot writes the real delay next to every trade.
+
+## Run the tests
+
+**Luck and copying, a few seconds:**
 
 ```
 pip install numpy
 python luck.py
+python copy_winners.py
 ```
 
 **All wallets, about 50 minutes, no packages needed:**
@@ -59,6 +75,13 @@ Then we did the same with luck. Every event kept its size, but a coin decided wh
 
 So about 25 of the 37 probably have real skill. The test cannot say which ones.
 
+## How we copied
+
+- We took the first trade of a winner in every market and side, from 1 October to 14 November 2026: 7,248 trades.
+- The copy pays the first real price on the same side, from 1 to 61 minutes later, and the fee. Then it holds until the end.
+- Only 2,253 trades had such a price. For the others we do not know what you would pay. If it is 1 cent more than the winner paid, copying all trades loses $1.7 for every $100.
+- The error is about 1 cent a share, so the copy may be slightly above or below zero.
+
 ## What the 37 do
 
 - **14 buy bets that are almost settled,** at 95 to 99 cents, and earn 1 to 2 percent.
@@ -77,6 +100,6 @@ The grouping is ours, and it is rough.
 
 ## Data
 
-Public data of Polymarket. We are not connected with Polymarket. `data/active_wallets.npz` is our own calculation: profit per wallet and event in dollars, without addresses, names or prices.
+Public data of Polymarket. We are not connected with Polymarket. The two files in `data` are our own calculations, without addresses and names: profit per wallet and event, and the prices of the copied trades.
 
 This is research, not investment advice, and not an invitation to bet.
