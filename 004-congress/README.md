@@ -8,7 +8,20 @@
 
 **Copy everyone in Congress: busted.** $1,000 that copied every reported purchase since January 2016 became $2,891. The S&P 500 made $3,794. The stocks that politicians **sold** did about the same as the stocks they bought: $3,011.
 
-**Secret knowledge: not proven.** Since April 2020 a portfolio of only the ten largest purchases beat the market: $3,901 against $2,935. But the reports do not look like a secret. In 118 periods of one year since 2016 fresh reports beat reports that are **one year old** in 66, and the largest purchases beat the largest **sales** in 62. Almost a coin flip. Five giant technology stocks made 63% of the gain. Without the two largest buyers of 157 members the recipe loses to the market, whatever last day we take. If you start in May 2022, it is a little behind the market.
+**Secret knowledge: not proven.** Since April 2020 a portfolio of only the ten largest purchases beat the market: $3,901 against $2,935. But the reports do not look like a secret. In 118 periods of one year since 2016 fresh reports beat reports that are **one year old** in 66, and the largest purchases beat the largest **sales** in 62. Almost a coin flip. Five giant technology stocks made 63% of the gain. If you start in May 2022, it is a little behind the market.
+
+> **!!! The test assumes that you can buy real US stocks and follow their trades every week.** [Not everyone can](#not-everyone-can-repeat-this).
+
+> **!!! The whole lead over the market rests on 2 of 157 members of Congress.**
+
+| The ten largest purchases, $1,000 since April 2020 | Became | Ahead of the market, by last day |
+|---|---|---|
+| All 157 members | $3,901 | 68 of 68 |
+| Without the second largest buyer | $2,908 | 67 of 68, but the lead is much smaller |
+| Without both | $2,587 | **0 of 68** |
+| The market: S&P 500 | $2,935 | |
+
+A last day is the end of each month from April 2021. In the middle of these days the lead is 50% with all members and 15% without the second largest buyer. Without both the recipe is 10% behind. Without only the largest buyer $1,000 became $4,225, so the second one matters most.
 
 ## $1,000 became
 
@@ -52,7 +65,7 @@ A public tracker shows [about 32% a year](https://www.quiverquant.com/strategies
 
 **Some results speak for the other side.** If we use only the reports of the last 4 weeks, fresh purchases made $4,155 since April 2020, old ones $2,034 and sales $1,898. With our 26 weeks, fresh reports beat old ones in 45 of the 67 one-year periods since April 2020. It may be a real effect or luck: the difference to the market is not statistically significant (t = 0.9).
 
-**Who made the gain?** Nvidia, Microsoft, Amazon, Apple and Broadcom made 63% of it since April 2020. Without the two largest buyers $1,000 became $2,587, less than the market. (For this count we used the member ids of the open list. They are not in our file.)
+**Who made the gain?** Nvidia, Microsoft, Amazon, Apple and Broadcom made 63% of it since April 2020.
 
 **Single purchases:** 45.2% of them were ahead of the S&P 500 after 26 weeks. For sales it was 45.1%. Most single stocks lose to the index, whoever buys them.
 
@@ -84,6 +97,7 @@ This method works only if you buy real US stocks and trade every week. Our numbe
 - Stocks without a price in our files are left out: many foreign companies and some that vanished. They are about 10% of the rows, almost equally in purchases and sales.
 - Some purchases are exercised options. Without them the big portfolio makes $3,856 since April 2020 and $1,622 since May 2022.
 - Some large awards are our conclusion from other reports of the same family, not a remark in the report itself.
+- To remove the two buyers we used the member ids of the open list. They are not in our file, so `congress.py` cannot repeat this one count.
 - We test copying. We do not say if somebody traded on secret information.
 
 ## Run it
