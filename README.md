@@ -4,11 +4,11 @@
 
 Famous ways to make money, tested with real data. Most do not survive.
 
-Each folder is one test from our YouTube channel: the question in plain words, the code, the numbers and the video.
+Each folder is one test from our YouTube channel [Strategy Busters](https://www.youtube.com/@StrategyBusters): the question in plain words, the code, the numbers and the video.
 
 | # | Question | Answer | Verdict | Video |
 |---|---|---|---|---|
-| [001](001-polymarket-winners) | Can you copy the winners on Polymarket? | No: one minute later their profit is gone. 27 of 100 wallets made money. Of 100 first-round winners, 18 won four rounds in a row. About 1 active wallet in 74 looks like real skill. | Copying the winners: **busted**. Real skill: **survived**, but very rare. | coming soon |
+| [001](001-polymarket-winners) | Can you copy the winners on Polymarket? | No: one minute later their profit is gone. 27 of 100 wallets made money. Of 100 first-round winners, 18 won four rounds in a row. About 1 active wallet in 74 looks like real skill. | Copying the winners: **busted**. Real skill: **survived**, but very rare. | [▶ watch](https://www.youtube.com/shorts/GXKRDYiUTg0) |
 
 ## How we test
 

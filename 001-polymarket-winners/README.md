@@ -1,8 +1,8 @@
 # 001. Can you copy the winners on Polymarket?
 
-<img src="cover.png" width="270" alt="The verdict: copying winners busted, real skill survived">
+<a href="https://www.youtube.com/shorts/GXKRDYiUTg0"><img src="cover.png" width="270" alt="Watch the video: copy the winners on Polymarket? We tested it"></a>
 
-**Video:** coming soon. [All tests](../README.md)
+**Video:** [Copy the Winners on Polymarket? We Tested It](https://www.youtube.com/shorts/GXKRDYiUTg0) (84 seconds). [All tests](../README.md)
 
 ## Answer
 
