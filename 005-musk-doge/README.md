@@ -1,8 +1,8 @@
 # 005. What if you believed Elon Musk about Dogecoin?
 
-<img src="cover.png" width="270" alt="Believe Musk? Dogecoin against bitcoin">
+<a href="https://www.youtube.com/shorts/2Ps_D96a1cw"><img src="cover.png" width="270" alt="Watch the video: what if you believed Elon Musk about Dogecoin?"></a>
 
-**Video:** coming soon. [All tests](../README.md)
+**Video:** [What If You Believed Elon Musk on Dogecoin? 68 Tweet Days vs Bitcoin](https://www.youtube.com/shorts/2Ps_D96a1cw) (74 seconds). [All tests](../README.md)
 
 ## Answer
 
