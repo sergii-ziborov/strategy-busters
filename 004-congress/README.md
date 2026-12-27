@@ -60,6 +60,23 @@ A public tracker shows [about 32% a year](https://www.quiverquant.com/strategies
 
 In the electronic reports of 2026 the largest "purchase", $5 to $25 million, has a remark: the shares were awarded to the spouse as a part of the pay. A program that reads only the word "purchase" puts half of the money into this stock. We added only this one report to the clean list. The result since April 2020 fell from $3,901 to $2,279, because half of the money sat in one stock that went from $18.87 to $5.00. The row "pay in shares" in the table counts all such reports as purchases.
 
+## Not everyone can repeat this
+
+This method works only if you buy real US stocks and trade every week. Our numbers are a calculation, not an account that somebody had.
+
+| | Everyone | Big |
+|---|---|---|
+| Stocks at the same time | about 500 | 10 |
+| Orders every Friday | about 550 | about 11 |
+| Money needed to hold at least one whole share of each, November 2026 | about $1.5 million | about $15,000 |
+| A fixed fee of $1 per order would cost | about $550 a week | about $11 a week |
+
+- **You need a broker with access to US stocks.** Not every country and not every account has it.
+- **With $1,000 you need a broker that sells parts of a share.** In "Everyone" it is about $2 for each stock.
+- **Fees can eat a small account.** We count 0.1% of every trade. Even $11 a week is more than $500 a year.
+- **Taxes and currency exchange are not counted.** Every sale with a profit can be taxed. It depends on where you live.
+- **We only buy.** The rows about sales mean that we buy the stocks that politicians sold. Nothing is sold short.
+
 ## What we do not know
 
 - The big portfolios are ten stocks chosen by a few rich families. Their differences of several hundred dollars are mostly noise: no portfolio in the table is significantly better than the market (all t values are below 2).
