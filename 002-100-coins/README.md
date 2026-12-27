@@ -1,8 +1,8 @@
 # 002. Buy 100 coins and wait a year: who picks them best?
 
-<img src="cover.png" width="270" alt="Who picks coins best: random, Twitter or AI?">
+<a href="https://www.youtube.com/shorts/RsSQO-sr2WM"><img src="cover.png" width="270" alt="Watch the video: Twitter vs AI vs random, who picks coins best?"></a>
 
-**Video:** coming soon. [All tests](../README.md)
+**Video:** [Twitter vs AI vs Random: Who Picks Coins Best?](https://www.youtube.com/shorts/RsSQO-sr2WM) (86 seconds). [All tests](../README.md)
 
 ## Answer
 
