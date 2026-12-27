@@ -87,6 +87,7 @@ The first run downloads hourly prices, about a minute. After that it takes a few
 ## Data
 
 - Tweets: Marc Owen Jones and George Mikros, [Profiling Elon Musk's Twitter/X evolution](https://zenodo.org/records/14836471), CC BY 4.0. We keep only the time and the number of likes in `tweets.csv`.
-- Prices: Binance, downloaded by the script. Before July 2019: [Coin Metrics](https://github.com/coinmetrics/data), CC BY-NC 4.0. The video has no ads.
+- Prices: Binance, downloaded by the script. Before July 2019: [Coin Metrics](https://github.com/coinmetrics/data), CC BY-NC 4.0. We earn nothing from the video.
+- Check: with the prices of CoinGecko the answer is the same, 5 of 5 and 0 of 63.
 
 Elon Musk has nothing to do with this test. This is research, not investment advice.

@@ -129,6 +129,6 @@ A few seconds. The data is already in the folder `data`.
 
 - Reports: [ZipLime, US Congress Trading Disclosures](https://huggingface.co/datasets/ZipLime/congress-trading), CC0, made from the official reports of the House and the Senate. `data/trades.csv.gz` keeps the dates, the stock, the side, the middle of the reported range and the kind. **No names:** we test the idea, not people.
 - Prices: [fails-to-deliver files of the SEC](https://www.sec.gov/data-research/sec-markets-data/fails-deliver-data), which contain closing prices. A work of the US government. We corrected splits.
-- US law (5 U.S.C. 13107) does not allow the use of these reports for commercial purposes, except by news media. This test is free and the video has no ads.
+- US law (5 U.S.C. 13107) does not allow the use of these reports for commercial purposes, except by news media. This test is free and we earn nothing from the video.
 
 This is research, not investment advice.

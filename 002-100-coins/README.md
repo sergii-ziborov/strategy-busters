@@ -88,7 +88,7 @@ python who_picks.py --month 2024-12
 
 ## Data
 
-- Prices: [Binance Vision](https://data.binance.vision), CC BY-NC-SA 4.0. Not for commercial use, and the video has no ads.
+- Prices: [Binance Vision](https://data.binance.vision), CC BY-NC-SA 4.0. Not for commercial use, and we earn nothing from the video.
 - Tweets A: K. Jahanbin, M. A. Zare Chahooki, F. Rahmanian, [Database of influencers' tweets in cryptocurrency (2021-2023)](https://data.mendeley.com/datasets/8fbdhh72gs/5), CC BY 4.0.
 - Tweets B: Stephan Akkerman, [Financial Tweets - Cryptocurrency](https://huggingface.co/datasets/StephanAkkerman/financial-tweets-crypto), MIT.
 - We changed them: `data/tweeted_coins.csv` keeps only the coin and the number of accounts (in A: of days). No names and no texts, because we test the idea, not people.
