@@ -3,3 +3,4 @@ __pycache__/
 paper_trades.json
 prices.pkl
 raw/
+003-before-1950/data/
