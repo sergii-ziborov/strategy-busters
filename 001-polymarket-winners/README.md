@@ -43,7 +43,7 @@ python who_wins.py
 One more win proves little, so we look at four rounds in a row.
 
 - **All wallets:** we take wallets active in at least 4 months and cut their active months into four equal parts. "Luck" means that every round is won with the usual chance of that round, and the past does not matter.
-  We joined two samples, about 7,100 wallets with 1,094 winners of round 1, so the numbers can be wrong by about 3. `who_wins.py` takes only 1,500 wallets: expect a difference of up to 7. Our own run gave 52, 33 and 21.
+  We joined two samples, 6,918 random wallets with 1,094 winners of round 1, so the numbers can be wrong by about 3. `who_wins.py` takes only 1,500 wallets: expect a difference of up to 7. Our own run gave 52, 33 and 21.
 - **The 37:** they were chosen on trades before 1 October 2026. The four rounds are 1 October to 14 November, cut into four equal pieces.
 
 ## The strict test
