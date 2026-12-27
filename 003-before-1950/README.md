@@ -8,7 +8,7 @@
 
 **Jumping in and out of the market: busted.** In the last ten years all six rules of this kind earned less than simply holding all US stocks, even without trading costs.
 
-**Buying last year's winners: survived.** $1,000 became $5,326, and holding all stocks gave $4,120. But in the ten years before that, none of the nine rules beat the market.
+**Buying last year's winners: survived.** $1,000 became $5,326, and holding all stocks gave $4,120. But in the ten years before that, [all nine rules, the winners too, lost to the market](#the-ten-years-before-all-nine-lost-to-the-market).
 
 ## Then and now
 
@@ -35,6 +35,25 @@ How many of the nine beat the market?
 | 1950 – Oct 2026 | 2 | 4 |
 | Nov 2006 – Oct 2016 | 0 | 3 |
 | Nov 2016 – Oct 2026 | 3 | 3 |
+
+### The ten years before: all nine lost to the market
+
+November 2006 to October 2016, after costs. Nobody ended below the starting $1,000, but every rule made less than simply holding all stocks.
+
+| Year | Rule | Growth a year | To the market | $1,000 became | Worst fall |
+|---|---|---|---|---|---|
+| | **Just hold all stocks** | **7.0%** | | **$1,969** | **-50%** |
+| 1922 | Dow Theory | 5.4% | -1.6 | $1,690 | -14% |
+| 1923 | Buy new highs | 0.9% | -6.1 | $1,090 | -17% |
+| 1930 | Skip Mondays | 3.4% | -3.6 | $1,403 | -42% |
+| 1934 | Cheap stocks | 0.5% | -6.5 | $1,047 | -70% |
+| 1934 | Day before a holiday | 0.8% | -6.2 | $1,083 | -6% |
+| 1935 | Sell in May | 6.5% | -0.5 | $1,885 | -30% |
+| 1935 | 200-day average | 6.3% | -0.7 | $1,845 | -21% |
+| 1937 | Last year's winners | 6.6% | -0.4 | $1,900 | -52% |
+| 1942 | Small companies in January | 6.9% | -0.1 | $1,957 | -51% |
+
+So a rule that won in the last ten years is not a rule that always wins. The worst falls here are seen on month ends. To repeat: `python old_rules.py --from 2006-11 --to 2016-10`.
 
 **What the Dow Theory was really good at.** In the crash that began in 1929 the market lost 84%. The worst fall of the Dow Theory in 1927-1949 was 36%, and it earned about the same as the market. In the last ten years: 25% against 34%, but for this calm you paid 5.6% a year.
 
