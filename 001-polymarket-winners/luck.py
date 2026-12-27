@@ -42,7 +42,11 @@ if __name__ == "__main__":
     print(f"passed the strict test        {real.sum()}")
     print(f"passed by luck, {replays} replays   {luck.mean():.1f} on average, most often {np.percentile(luck, 5):.0f} to {np.percentile(luck, 95):.0f}, at most {luck.max()}")
     print(f"probably real skill           {real.sum() - luck.mean():.0f}, or 1 wallet in {n_wallets / (real.sum() - luck.mean()):.0f}")
-    later = D["later"]  # profit from 1 October to 14 November, wallets with 10+ events; empty if not seen
-    for name, group in (("passed", real), ("all the others", ~real)):
-        x = later[group & ~np.isnan(later)]
-        print(f"later, {name:15}        {(x > 0).sum()} of {len(x)} in profit ({100 * (x > 0).mean():.0f}%)")
+    # Four more rounds: 1 October to 14 November in four equal pieces. Empty = no trades in that round.
+    rounds = D["later"].astype(float)
+    traded = ~np.isnan(rounds)
+    total = np.nansum(rounds, axis=1)
+    for name, group in (("the ones who passed", real), ("all the others", ~real)):
+        seen, every = group & traded.any(axis=1), group & traded.all(axis=1)
+        print(f"four rounds later, {name}: {(total[seen] > 0).sum()} of {seen.sum()} in profit ({100 * (total[seen] > 0).mean():.0f}%)")
+        print(f"   in profit in every round: {(rounds[every] > 0).all(axis=1).sum()} of the {every.sum()} who traded in all four ({100 * (rounds[every] > 0).all(axis=1).mean():.0f}%)")

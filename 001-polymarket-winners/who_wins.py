@@ -1,6 +1,6 @@
 """How many Polymarket wallets make money, and do the winners win again?
 
-    python who_wins.py                 # everything, about 25 minutes
+    python who_wins.py                 # everything, about 50 minutes
     python who_wins.py --pages 50      # a quick try: only the 50,000 busiest wallets, NOT the real answer
 
 No packages needed. It reads the public Polymarket data API slowly (4 requests a second), needs no key,
@@ -58,8 +58,8 @@ def all_wallets(pages, sample_size, rng):
     return profits, sample
 
 
-def two_halves(wallet):
-    """Profit in the first and in the second half of the wallet's active months, or None if there are fewer than 4."""
+def four_rounds(wallet):
+    """Profit in four equal parts of the wallet's active months, or None if there are fewer than 4 active months."""
     points = (get("/v2/user-pnl", user=wallet, interval="max", fidelity="1d")["data"] or {}).get("points", [])
     month_end = {}
     for p in points:
@@ -71,8 +71,27 @@ def two_halves(wallet):
         if now[1] > before[1]:  # it traded in this month
             months.append(now[0] - before[0])
         before = now
-    half = len(months) // 2
-    return (sum(months[:half]), sum(months[half:])) if len(months) >= 4 else None
+    if len(months) < 4:
+        return None
+    size, extra = divmod(len(months), 4)
+    ends = [size * k + min(k, extra) for k in range(5)]  # the first rounds are one month longer if needed
+    return [sum(months[ends[k]:ends[k + 1]]) for k in range(4)]
+
+
+def tell_rounds(wallets):
+    """How long do the winners of round 1 keep winning, and how long would they by luck?"""
+    results = [r for r in map(four_rounds, wallets) if r]
+    winners = [r for r in results if r[0] > 0]
+    if not winners:
+        return print("too few wallets")
+    print(f"active in 4 or more months: {len(results)}, won round 1: {len(winners)}")
+    luck = 100.0
+    for k in (1, 2, 3):
+        luck *= sum(r[k] > 0 for r in results) / len(results)
+        streak = sum(all(x > 0 for x in r[1 : k + 1]) for r in winners) / len(winners)
+        error = 196 * (streak * (1 - streak) / len(winners)) ** 0.5
+        print(f"of 100 winners, still winning after round {k + 1}: {100 * streak:.0f} (plus or minus {error:.0f}), by luck {luck:.0f}")
+    print(f"of 100 winners, lost money in rounds 2 to 4 together: {100 * sum(sum(r[1:]) < 0 for r in winners) / len(winners):.0f}")
 
 
 if __name__ == "__main__":
@@ -92,9 +111,4 @@ if __name__ == "__main__":
     print(f"typical result       {statistics.median(profits):+.2f} dollars")
 
     print(f"Step 2. History of {len(sample):,} random wallets")
-    halves = [h for h in map(two_halves, sample) if h]
-    print(f"active in 4 or more months: {len(halves)}")
-    for name, group in (("won the first half", [b for a, b in halves if a > 0]), ("lost the first half", [b for a, b in halves if a <= 0])):
-        if group:
-            won = sum(b > 0 for b in group) / len(group)
-            print(f"{name:20} {len(group):4} wallets, {100 * won:.0f}% won the second (plus or minus {196 * (won * (1 - won) / len(group)) ** 0.5:.0f})")
+    tell_rounds(sample)

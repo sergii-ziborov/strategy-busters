@@ -13,10 +13,12 @@
 | How many wallets have traded? | 3,353,498 | `who_wins.py` |
 | How many made money? | 27 of 100. The typical wallet lost about $5 | `who_wins.py` |
 | How many made more than $100? | 7 of 100 | `who_wins.py` |
-| Do winners win again? | 49% of those who won the first half won the second. Of those who lost, 39% | our weighted sample; `who_wins.py` repeats it with a simple one |
+| Do winners win again? | Of 100 winners of round 1, 44 won round 2, 26 won rounds 2 and 3, and 15 won all four. Luck alone: 40, 19 and 9 | our weighted sample; `who_wins.py` repeats it with a simple one |
+| Do they lose it later? | 59 of those 100 lost money in rounds 2 to 4 together. Of the losers of round 1, 63 of 100 | same |
 | How many active wallets passed a strict test? | 37 of 1,832 | `luck.py` |
 | How many would pass by luck? | about 12 | `luck.py` |
-| Did the 37 keep winning? | 23 of the 26 we saw later. All other active wallets: 54% | `luck.py` |
+| Did the 37 keep winning? | Four rounds later, 29 of the 33 who still traded were in profit. All other active wallets: 51% | `luck.py` |
+| Did they win every round? | 10 of the 26 who traded in all four rounds (38%). All others: 18% | `luck.py` |
 | Can you copy them one minute later? | No: about 1.5 cents lost per share, 1,301 trades | our notes, code not here yet |
 
 Numbers from the whole history end on 24 December 2026. If you run the script later, they will be a little different.
@@ -30,11 +32,18 @@ pip install numpy
 python luck.py
 ```
 
-**All wallets, about 25 minutes, no packages needed:**
+**All wallets, about 50 minutes, no packages needed:**
 
 ```
 python who_wins.py
 ```
+
+## The four rounds
+
+One more win proves little, so we look at four rounds in a row.
+
+- **All wallets:** we take wallets active in at least 4 months and cut their active months into four equal parts. "Luck" means that every round is won with the usual chance of that round, and the past does not matter.
+- **The 37:** they were chosen on trades before 1 October 2026. The four rounds are 1 October to 14 November, cut into four equal pieces.
 
 ## The strict test
 
