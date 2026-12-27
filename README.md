@@ -10,7 +10,7 @@ Each folder is one test from our YouTube channel [Strategy Busters](https://www.
 |---|---|---|---|---|
 | [001](001-polymarket-winners) | Can you copy the winners on Polymarket? | No: one minute later their profit is gone. 27 of 100 wallets made money. Of 100 first-round winners, 18 won four rounds in a row. About 1 active wallet in 74 looks like real skill. | Copying the winners: **busted**. Real skill: **survived**, but very rare. | [▶ watch](https://www.youtube.com/shorts/GXKRDYiUTg0) |
 | [002](002-100-coins) | Buy 100 coins and wait a year: who picks them best? | It made money in 37 of 84 months, and 95% of the profit came from 2020. In a typical year random coins lost 36%, and popular coins, crypto Twitter and a neural net lost 20% to 25%. Bitcoin alone made 48%. | Any time: **busted**. After a crash: **survived**, but we saw only two crashes. | [▶ watch](https://www.youtube.com/shorts/RsSQO-sr2WM) |
-| [003](003-before-1950) | Nine trading rules invented before 1950: do they still work? | In the last ten years three of nine beat simply holding all US stocks, in the ten years before none did. All six rules that jump in and out of the market lost to holding. | Jumping in and out: **busted**. Last year's winners: **survived**, but not proven. | coming soon |
+| [003](003-before-1950) | Nine trading rules invented before 1950: do they still work? | In the last ten years three of nine beat simply holding all US stocks, in the ten years before none did. All six rules that jump in and out of the market lost to holding. | Jumping in and out: **busted**. Last year's winners: **survived**, but not proven. | [▶ watch](https://www.youtube.com/shorts/rzKYLsve_ew) |
 
 ## How we test
 

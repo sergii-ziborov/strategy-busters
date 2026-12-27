@@ -1,8 +1,8 @@
 # 003. Nine trading rules invented before 1950: do they still work?
 
-<img src="cover.png" width="270" alt="Nine old rules, before 1950: still working?">
+<a href="https://www.youtube.com/shorts/rzKYLsve_ew"><img src="cover.png" width="270" alt="Watch the video: nine trading rules from before 1950, do they still work?"></a>
 
-**Video:** coming soon. [All tests](../README.md)
+**Video:** [9 Trading Rules From Before 1950: Do They Still Work?](https://www.youtube.com/shorts/rzKYLsve_ew) (78 seconds). [All tests](../README.md)
 
 ## Answer
 
