@@ -57,9 +57,9 @@ Each player buys 20 coins for the same money every month, February 2022 to Decem
 - **"Better than random" is not proven.** The players were not better every year: Twitter and popular coins lost to random in 2022, the neural net in 2023. Four years are too few.
 - The advantage of popular coins and of Twitter comes from a few giants: ETH, SOL, PEPE.
 - A small neural net is noisy. Four separate groups of ten networks gave -17%, -20%, -21% and -22%. So the order of the three players means nothing.
-- 18% of the coins picked by the neural net left Binance within the year (all coins: 11%, Twitter: 2%). We count them at the last price. If they were worth nothing, the neural net would lose 32%, and random about 41%.
+- 18% of the coins picked by the neural net left the exchange within the year (all coins: 11%, Twitter: 2%). We count them at the last price. If they were worth nothing, the neural net would lose 32%, and random about 41%.
 - The rule that finds calls in tweets is simple. We read 120 tweets by eye: it was right in about 8 of 10 in the big archive (B) and in 4 of 10 in the small one (A). The table uses B. In A (10 purchases, October 2022 to July 2023) Twitter coins made +54%, random +52% and bitcoin +129%.
-- Binance chose which coins to list. Coins from other places are not here.
+- The exchange chose which coins to list. Coins from other places are not here.
 - Neighbouring months overlap, and there were only two full cycles. This is history, not a law.
 
 ## Run it
@@ -81,7 +81,7 @@ python who_picks.py --month 2024-12
 ## The rules
 
 1. Buy at the first weekly close of a month, sell 52 weeks later. Fee 0.1% on each side.
-2. All coins with a USDT pair on Binance and 5 weeks of trading. No stable, wrapped or leveraged tokens, no tokenised stocks.
+2. All coins with a USDT pair on the exchange (see Data) and 5 weeks of trading. No stable, wrapped or leveraged tokens, no tokenised stocks.
 3. A coin that disappears is sold at its last price. LUNA in May 2022 is zero.
 4. When one old token became ten or a thousand new ones, this is not a profit or a loss. We correct it.
 5. The rules were written down before the results. After an independent check we fixed three token swaps and used 40 networks instead of 10, because 10 gave a lucky number.

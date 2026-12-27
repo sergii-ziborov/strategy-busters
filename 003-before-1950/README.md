@@ -10,6 +10,8 @@
 
 **Buying last year's winners: survived.** $1,000 became $5,326, and holding all stocks gave $4,120. But in the ten years before that, [all nine rules, the winners too, lost to the market](#the-ten-years-before-all-nine-lost-to-the-market).
 
+> **!!! This is a calculation, not a real account.** The rules need real US stocks, hundreds at once, and many of them are small and hard to buy. [Not everyone can repeat this](#not-everyone-can-repeat-this).
+
 ## Then and now
 
 Growth a year after costs. In brackets: the difference to holding all stocks.
@@ -59,6 +61,22 @@ So a rule that won in the last ten years is not a rule that always wins. The wor
 
 **Why did the rules lose now?** The market went up in 82 months of 120. The Dow Theory was in stocks 77% of the time, Sell in May 49%, the day before a holiday 4%.
 
+## Not everyone can repeat this
+
+How many companies you would have to hold at the same time:
+
+| | January 1927 | October 2026 |
+|---|---|---|
+| All US stocks, "the market" in our test | about 500 | about 3,400 |
+| 1937, last year's winners | 47 | 400 |
+| 1934, cheap stocks | 43 | 474 |
+| 1942, the smallest companies, every January | 51 | 1,284, on average worth only $140 million |
+
+- **In 1927 one person could not buy all stocks in one order.** There was no fund for the whole market. So even "simply holding" was hard then.
+- **The winners change all the time.** By our estimate 30% of the basket is replaced every month. Today that is about 120 companies out and 120 in.
+- **Small companies are hard to buy and to sell.** Few shares are traded, and your own order moves the price. We count 2.5 times the normal cost for them in January. The real cost can be higher.
+- **The six rules that jump in and out are easier today:** one fund of all US stocks is enough. But you need a broker with access to US stocks, and every sale with a profit can be taxed. We do not count taxes.
+
 ## What we do not know
 
 - **No winner is proven.** The best difference of the last ten years has a t value of 0.8. People usually ask for 2 or more.
@@ -67,7 +85,7 @@ So a rule that won in the last ten years is not a rule that always wins. The wor
 - **The old costs are our estimate:** 0.5% for one purchase or sale to 1929, 1% to 1933, 0.8% to 1949, more for small companies. With half of these costs five rules win before 1950, with double costs none does. The last ten years do not depend on this.
 - **The Dow Theory has no exact formula.** We use new highs and lows of 63 trading days. We tried eight lengths from 21 to 252 days: the result before 1950 goes from -4.2% to +2.1% a year against the market. In the last ten years it is behind with every length.
 - Most of the rules became known in the middle of the first period. So for them 1927-1949 is partly the past in which people noticed the rule.
-- "Winners" and "cheap stocks" are groups of hundreds of companies. One person would buy fewer and get another result. Taxes are not counted.
+- A person who buys only some of the companies of a group gets another result than the group.
 
 ## Run it
 

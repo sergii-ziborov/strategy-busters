@@ -53,7 +53,7 @@ The number "0 of 63" is true for one day. We also took every week since January 
 
 ## The jump is over in one hour
 
-In the hour of the tweet Dogecoin grew by 3.9% on average, and by more than 5% on 23 of 67 days (Binance, since July 2019). After "One word: Doge" it was 17%, on 4 February 2021 it was 28%. Bitcoin did not move in these hours. At the next full hour, when we buy, the jump was over: the next hour gave zero on average. A person who reads the tweet an hour later pays the new price.
+In the hour of the tweet Dogecoin grew by 3.9% on average, and by more than 5% on 23 of 67 days (hourly prices, since July 2019). After "One word: Doge" it was 17%, on 4 February 2021 it was 28%. Bitcoin did not move in these hours. At the next full hour, when we buy, the jump was over: the next hour gave zero on average. A person who reads the tweet an hour later pays the new price.
 
 ## And Shiba Inu?
 
