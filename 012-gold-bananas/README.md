@@ -1,8 +1,8 @@
 # 012. Gold, bananas or stocks: where did $1,000 grow?
 
-<img src="cover.png" width="270" alt="Gold or bananas? $1,000 in 1980, sold in 2000: gold $421, bananas $1,200">
+<a href="https://www.youtube.com/shorts/4ovOlX7cEqw"><img src="cover.png" width="270" alt="Gold or bananas? $1,000 in 1980, sold in 2000: gold $421, bananas $1,200"></a>
 
-**Video:** coming soon. [All tests](../README.md)
+**Video:** [Gold vs Bananas vs Stocks: $1,000 Since 1980](https://www.youtube.com/shorts/4ovOlX7cEqw) (67 seconds). [All tests](../README.md)
 
 ## Answer
 

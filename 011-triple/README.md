@@ -1,8 +1,8 @@
 # 011. What if you held 3x stocks since 1929?
 
-<img src="cover.png" width="270" alt="3x stocks in 1929: $1,000 became $1.08">
+<a href="https://www.youtube.com/shorts/3XNbZyZ-HUo"><img src="cover.png" width="270" alt="3x stocks in 1929: $1,000 became $1.08"></a>
 
-**Video:** coming soon. [All tests](../README.md)
+**Video:** [What If You Held 3x Stocks Since 1929? $1,000 Became $1.08](https://www.youtube.com/shorts/3XNbZyZ-HUo) (67 seconds). [All tests](../README.md)
 
 ## Answer
 

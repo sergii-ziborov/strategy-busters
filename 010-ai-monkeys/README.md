@@ -1,8 +1,8 @@
 # 010. AI against 10,000 monkeys: who picks stocks better?
 
-<img src="cover.png" width="270" alt="AI vs 10,000 monkeys">
+<a href="https://www.youtube.com/shorts/V4znGFXpbZs"><img src="cover.png" width="270" alt="AI vs 10,000 monkeys"></a>
 
-**Video:** [AI vs 10,000 Monkeys: Who Picks Stocks Better?](https://www.youtube.com/shorts/V4znGFXpbZs). [All tests](../README.md) · [Rules of the live match 2027](LIVE_RULES.md)
+**Video:** [AI vs 10,000 Monkeys: Who Picks Stocks Better?](https://www.youtube.com/shorts/V4znGFXpbZs) (61 seconds). [All tests](../README.md) · [Rules of the live match 2027](LIVE_RULES.md)
 
 ## Answer
 
