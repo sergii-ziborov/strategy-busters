@@ -1,0 +1,24 @@
+name,ticker,kind,in_video,price_2025_12_31,price_2026_12_30
+Moderna,MRNA,stock,yes,29.49,259.88
+Hyperliquid,HYPE,coin,yes,25.4338,66.1604
+Bitcoin,BTC,coin,yes,87508.8,49938.2
+Sandisk,SNDK,stock,yes,29.6725,85.55
+Gold,GC=F,metal,yes,4341.1,3533.6
+Nvidia,NVDA,stock,yes,186.5,136.67
+FICO,FICO,stock,yes,1690.62,604.73
+World Liberty Financial,WLFI,coin,yes,0.143297,0.00676
+Zcash,ZEC,coin,no,512.558,973.578
+NEAR,NEAR,coin,no,1.5121,2.55163
+Ethereum,ETH,coin,no,2967.04,1594.56
+Solana,SOL,coin,no,124.484,60.3658
+XRP,XRP,coin,no,1.83997,0.756919
+Dogecoin,DOGE,coin,no,0.117293,0.0470081
+Official Trump,TRUMP,coin,no,4.80172,0.771865
+Okta,OKTA,stock,no,86.47,254.05
+Dell,DELL,stock,no,125.88,359.36
+Palo Alto Networks,PANW,stock,no,184.2,522.92
+AMC,AMC,stock,no,1.56,3.73
+Tesla,TSLA,stock,no,449.72,387.54
+Silver,SI=F,metal,no,70.134,40.274
+S&P 500,^GSPC,index,no,6845.5,7331.44
+MYX Finance,MYX,coin,no,3.82136,0.0316
