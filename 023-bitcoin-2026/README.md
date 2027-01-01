@@ -1,22 +1,24 @@
 # 023. Who knew the price of bitcoin at the end of 2026?
 
-<a href="https://www.youtube.com/shorts/WSlNpau6PoY"><img src="cover.png" width="270" alt="Bitcoin 2026, who knew? Six experts said $115,000 to $180,000, the real price was $51,000"></a>
+<a href="https://www.youtube.com/shorts/WSlNpau6PoY"><img src="cover.png" width="270" alt="Bitcoin 2026, who knew? Six experts said $115,000 to $180,000, the price on the last day was about $51,000"></a>
 
 **Video:** [6 Experts Predicted Bitcoin for the End of 2026. Not One Was Close.](https://www.youtube.com/shorts/WSlNpau6PoY) (80 seconds). [All tests](../README.md)
 
 ## Answer
 
-Nobody of the six big names whose forecast for the end of the year we could confirm. The lowest of them was $115,000. Bitcoin ended 2026 at about **$51,000**.
+Nobody of the six big names whose forecast for the end of the year we could confirm. The lowest of them was $115,000. Bitcoin ended 2026 at about **$49,300**.
+
+> **Correction, 1 January 2027:** the video says about $51,000. That was the price at midday on 31 December, and bitcoin fell before the day was over. This page now uses the closing price. Every forecast is even further away, and the verdict is the same.
 
 | Who | Said on | End of 2026 | Too high by |
 |---|---|---|---|
-| **Buster: "nothing will change"** | 31 December 2025 | **$87,500** | **72%** |
-| Sean Farrell, Fundstrat | 17 December 2025 | $115,000 | 125% |
-| Citi, 12 months ahead | 19 December 2025 | $143,000 | 180% |
-| Gautam Chhugani, Bernstein | 8 December 2025 | $150,000 | 194% |
-| Geoff Kendrick, Standard Chartered | 9 December 2025 | $150,000 | 194% |
-| Lance Vitanza, TD Cowen | 14 January 2026 | $177,000 | 247% |
-| Brad Garlinghouse, Ripple | 4 December 2025 | $180,000 | 253% |
+| **Buster: "nothing will change"** | 31 December 2025 | **$87,500** | **77%** |
+| Sean Farrell, Fundstrat | 17 December 2025 | $115,000 | 133% |
+| Citi, 12 months ahead | 19 December 2025 | $143,000 | 190% |
+| Gautam Chhugani, Bernstein | 8 December 2025 | $150,000 | 204% |
+| Geoff Kendrick, Standard Chartered | 9 December 2025 | $150,000 | 204% |
+| Lance Vitanza, TD Cowen | 14 January 2026 | $177,000 | 259% |
+| Brad Garlinghouse, Ripple | 4 December 2025 | $180,000 | 265% |
 
 **"Experts know the price of bitcoin in a year": busted, for 2026.**
 
@@ -65,7 +67,7 @@ Decisions we made after we saw the numbers:
 - **Six forecasts in one year say nothing about the skill of one person.** They all looked at the same market, so this is closer to one mistake than to six.
 - We surely missed some forecasts. The loud ones are easier to find, and the loud ones are high.
 - "Nothing will change" is not a good forecast. It was only less wrong this time. In a year when bitcoin doubles it would lose.
-- The price of 31 December 2026 was taken at 12:47 UTC ($50,979 on Coinbase), before the day was over, and it is rounded. We will add the closing price here.
+- The year ends at midnight UTC here. The last price of 31 December 2026 was $49,316 on Coinbase and $49,331 on Kraken, rounded to $49,300. The video used the price of 12:47 UTC, $50,979 on Coinbase. During that day bitcoin traded between about $48,800 and $51,700.
 
 ## Run it
 

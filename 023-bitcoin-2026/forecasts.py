@@ -7,7 +7,7 @@
 import argparse, csv, pathlib
 
 START, HIGH, LOW = 87500, 97900, 40800      # 31 December 2025; highest and lowest price of 2026 (14 January, 5 December), rounded
-END = 51000                                 # 31 December 2026, rounded
+END = 49300                                 # close of 31 December 2026 (UTC), rounded
 
 
 def main():
