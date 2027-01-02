@@ -1,0 +1,52 @@
+date,event,reason
+2015-03-25,Saudi-led air campaign in Yemen,Fails 'strikes only on armed groups in a third country' (the Houthis). List A also found that BBC led with the Germanwings crash.
+2015-09-30,Russian air strikes in Syria,Fails 'attack the territory of another state' and the armed-groups clause: done at the Syrian government's invitation.
+2015-11-24,Turkey downs a Russian jet,Fails 'NOT events: shoot-downs'.
+2016-04-02,Nagorno-Karabakh four-day war,"Fails 'top world news story' (judgment in list B, not rechecked) and 'territory of another state'."
+2016-08-24,Turkey enters northern Syria (Euphrates Shield),Fails the armed-groups clause.
+2016-09-28,India's 'surgical strikes' in Kashmir,Fails 'top world news story': list A found other stories leading BBC pages. List A dates it 29 September; not rechecked.
+2016-10-12,US missiles on Houthi radar sites,Fails the armed-groups clause.
+2018-01-20,"Turkey attacks Afrin, Syria",Fails the armed-groups clause (Kurdish groups).
+2018-02-10,Israel strikes Syria after an F-16 is lost,Fails 'clear new step' (strikes were already regular); the lead story was a shoot-down.
+2018-05-09,Israel-Iran exchange over Golan and Syria,"Fails 'openly' (Iran did not claim the rockets) and 'first direct attack between these two states' on territory: Israel hit Syria, not Iran."
+2019-02-27,Pakistan's air strike in answer to India,"DISPUTED, was in list B. Fails 'start or clear new step': not the first attack of the exchange, not the first ever attack by Pakistan on India, not a new state, not a return after a pause."
+2019-09-14,Attack on Saudi oil plants at Abqaiq,"Fails 'openly attack': claimed by the Houthis, denied by Iran."
+2019-10-09,Turkey's ground offensive in north-east Syria,"Fails the armed-groups clause: aimed at Kurdish-led forces, not the Syrian state. Close call."
+2020-02-27,Turkey-Syria fighting in Idlib and Operation Spring Shield (1 March),Fails 'top world news story': coronavirus and US primaries led.
+2020-06-15,India-China Galwan clash,Fails 'openly attack the territory of another state' with the listed weapons: hand-to-hand clash on a disputed border.
+2020-09-27,Second Nagorno-Karabakh war starts,"DISPUTED, was in list B. Fails 'territory of another state': the offensive was on land internationally recognised as Azerbaijan's. I found only an Armenian claim of an attack towards Vardenis on that day; the well-documented strikes there date from 29 September. Top story was split: BBC World and Al Jazeera led with it, AP did not."
+2022-03-12,Iranian missiles on Erbil,Fails 'top world news story' (war in Ukraine).
+2022-09-12,Azerbaijan attacks inside Armenia,Fails 'top world news story' (judgment in both lists; no front page was read).
+2023-09-19,Azerbaijan's offensive in Nagorno-Karabakh,Fails 'territory of another state'.
+2024-01-11,US and UK start strikes on the Houthis in Yemen,Fails the armed-groups clause.
+2024-01-16,Iran strikes Pakistan,Fails the armed-groups clause: Iran said it hit a militant group.
+2024-01-18,Pakistan strikes Iran,Fails the armed-groups clause: the stated targets were separatist groups. Close call.
+2024-04-01,Strike on Iran's consulate in Damascus,Fails 'openly attack': Israel did not claim it.
+2024-04-19,"Strike near Isfahan, Iran",Fails 'openly attack': Israel did not acknowledge it. List B dates it 18 April; the UTC date was not rechecked.
+2024-07-31,Killing of Hamas leader Haniyeh in Tehran,Fails 'openly' at the time; he was not another state's general.
+2024-08-06,Ukraine enters Russia's Kursk region,Fails 'start or clear new step' as the rule defines it: inside a running war.
+2024-09-30,Israel's ground operation in Lebanon,Fails the armed-groups clause (Hezbollah).
+2024-12-08,Israeli forces enter the Syrian buffer zone,Fails 'top world news story': the fall of Assad led.
+2025-03-18,Israel resumes strikes on Gaza,"Fails 'territory of another state': the target was Hamas, which the rule names only for 7 October 2023."
+2025-05-09,Pakistan's Operation Bunyan-un-Marsoos against India,"DISPUTED, was in list B. Fails 'start or clear new step': a reply inside the conflict counted on 6 May. Its UTC date (9 or 10 May) also stays unverified: one Indian outlet says 01:00 on 10 May, while Wikipedia places it after Indian missiles hit at 02:09."
+2025-07-16,Israel bombs the Syrian defence ministry in Damascus,"Fails 'first day' and 'pause of at least 30 days' (third day of a series, per list A)."
+2025-07-24,Thailand-Cambodia fighting starts,"Fails 'top world news story': list A found other stories leading BBC, CNN, AP and Al Jazeera."
+2025-09-09,"Israel strikes Hamas leaders in Doha, Qatar","Fails 'strikes only on armed groups in a third country', applied literally."
+2025-09-10,Russian drones over Poland,Fails 'openly attack': Russia denied intent.
+2025-10-09,Pakistan-Afghanistan strikes and clashes,Fails 'top world news story' (Gaza ceasefire); first strikes were not openly claimed.
+2025-12-08,Thailand resumes air strikes on Cambodia,Fails 'top world news story'.
+2026-02-21,Pakistan strikes militant camps in Afghanistan,Fails the armed-groups clause and 'top world news story'.
+2026-02-26,"Pakistan bombs Kabul, 'open war' with Afghanistan","DISPUTED, was in list A. Fails 'top world news story'. Archived pages of 27 February: BBC and Al Jazeera led with it for part of the day, but AP, CNN and NYT led with other stories (Clinton-Epstein testimony, Cuba, US-Iran). That is 2 of 5 outlets. It passes the other clauses, so it is the closest exclusion."
+2026-03-02,Hezbollah enters the war and Israel attacks in Lebanon,Fails the armed-groups clause.
+2026-03-28,Houthis fire missiles at Israel,Fails 'armed forces of one state'.
+2026-04-08,"Strikes on Iran's Lavan and Sirri islands, attributed to the UAE",Fails 'openly attack'.
+2026-05-04,"Missiles and drones hit Fujairah, UAE",Fails 'openly attack': list A reports that Iran's military denied it.
+2026-05-25,US 'self-defence' strikes on Iran,Fails 'pause of at least 30 days': 18 days after 7 May.
+2026-06-03,Strike on Kuwait airport,Nobody admitted it: Iran's Revolutionary Guards denied it.
+2026-06-09,US-Iran strikes after an Apache helicopter is lost,Fails 'clear new step': two days after the 7 June exchange.
+2026-07-29,US strikes Iran after a six-day pause,Fails 'pause of at least 30 days'; no formal ceasefire was found.
+2026-09-01,Wider US strikes on Iran,Fails 'clear new step': two days after 30 August.
+2026-09-03,Houthi offensive in Yemen and later attacks on Saudi Arabia,Fails 'armed forces of one state'.
+2026-11-02,US strikes on Qeshm Island,"Fails 'top world news story': the US midterms led BBC and it was not the top item on CNN, though Al Jazeera placed it high. Also weak on 'openly': it was confirmed by unnamed officials, and CENTCOM issued no statement."
+2026-12-13,Alleged US strikes on Hengam Island and near Jask (13 and 22 December),Fails 'openly attack': alleged by Iran only.
+2026-12-25,RSF attacks Sudan from Ethiopian territory,"Fails 'armed forces of one state': the RSF is an armed group, and Ethiopia's role is only alleged."
