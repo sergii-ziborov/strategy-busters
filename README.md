@@ -34,6 +34,7 @@ Each folder is one test from our YouTube channel [Strategy Busters](https://www.
 | [024](024-new-year) | $100 in a box: who won 2026, who lost, and what looks promising? | Moderna $881, Hyperliquid $260, Sandisk $984 in June and $288 now, bitcoin $57, FICO $36, WLFI $5. Of eight "best stocks for 2026" lists two beat the market, and none had Moderna. | The top lists know the best stocks of next year: **not proven**. | [▶ watch](https://www.youtube.com/shorts/llpaY1CkuJg) |
 | [025](025-bitcoin-2027) | The same experts, new numbers: where will bitcoin end 2027? | A sealed envelope. Standard Chartered $100,000, TD Cowen $104,038, Citi $72,597 in 12 months, Bernstein $150,000 by mid-2027, and Buster: "nothing will change", $49,300. The rules are written before the result. | **Open until 31 December 2027.** | [▶ watch](https://www.youtube.com/shorts/PTOX9VnrXgg) |
 | [026](026-war-bitcoin) | Buy bitcoin when a war starts? | 17 attacks since 2015, wars and single strikes. 50 days later bitcoin was higher in 14 of 17, after any day in 10 of 17. But the typical gain was +6.1%, after any day +5.3%. | Buy when a war starts: **not proven**. We look again on 20 February 2027. | coming soon |
+| [027](027-three-experts) | Kiyosaki, Tom Lee, Cathie Wood: how good are their predictions? | 81 predictions with a date, 2016 to 2026: 24 came true on time, 26 late, 31 did not. Buster, who says "the price will not change", was closer in 44 of 70 price predictions. | These three can see the future: **not proven**. | coming soon |
 
 ## How we test
 
