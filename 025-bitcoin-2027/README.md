@@ -1,8 +1,8 @@
 # 025. The same experts, new numbers: where will bitcoin end 2027?
 
-<img src="cover.png" width="270" alt="Bitcoin 2027, they say: $150,000? $25,000? A sealed envelope and Buster in a Santa hat">
+<a href="https://www.youtube.com/shorts/PTOX9VnrXgg"><img src="cover.png" width="270" alt="Bitcoin 2027, they say: $150,000? $25,000? A sealed envelope and Buster in a Santa hat"></a>
 
-**Video:** coming soon (50 seconds). [All tests](../README.md)
+**Video:** [Bitcoin 2027: The Experts Who Missed Have New Numbers](https://www.youtube.com/shorts/PTOX9VnrXgg) (50 seconds). [All tests](../README.md)
 
 ## Answer
 
